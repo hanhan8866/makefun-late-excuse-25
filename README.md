@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/hanhan8866/makefun-late-excuse-25/rank.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
 [![reward](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/hanhan8866/makefun-late-excuse-25/reward.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
 
-One line, the funniest excuse for being late to work.
+One line, a late-for-work excuse that blames the train connection — and admits the connection wasn't the only thing running late.
 
-> Sorry I'm late; my kid asked what I do at work, and I didn't want to leave until one of us had an answer.
+> My train arrived on schedule, my connection didn't, and somehow neither did I.
 
 ## Run it
 

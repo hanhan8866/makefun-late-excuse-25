@@ -6,7 +6,7 @@ exactly as written, no trailing newline, UTF-8.
 """
 import os
 
-LINE = "Sorry I'm late; my kid asked what I do at work, and I didn't want to leave until one of us had an answer."
+LINE = "My train arrived on schedule, my connection didn't, and somehow neither did I."
 
 # Length guard: the entry must be 1-120 characters of non-blank text.
 if len(LINE) < 1 or len(LINE) > 120 or LINE.strip() == "":
